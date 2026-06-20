@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="dashboard-header">
+        <h1>Student Dashboard</h1>
+        <p class="description">
+            კეთილი იყოს თქვენი მობრძანება სტუდენტის პირად სივრცეში.<br>
+            აქ შეგიძლიათ მართოთ თქვენი განრიგი, ნახოთ მიმდინარე საგნები და თვალი ადევნოთ პროგრესს.
+        </p>
+        
+        <div class="search-login-container">
+            <input type="text" placeholder="მოძებნე საგანი..." class="search-input">
+            <button class="login-btn">Login</button>
+        </div>
+    </header>
+
+    <main class="dashboard-content">
+        <section class="subjects-section">
+            <h2>მიმდინარე სემესტრის საგნები</h2>
+            <ul class="subjects-list">
+                <li>კალკულუსი II</li>
+                <li>ზოგადი ფიზიკა</li>
+                <li>ალგორითმების საფუძვლები</li>
+                <li>მონაცემთა ბაზები</li>
+                <li>ვებ-ტექნოლოგიები</li>
+                <li>ხელოვნური ინტელექტი</li>
+            </ul>
+        </section>
+
+        <section class="cards-section">
+            <div class="card math-card">
+                <h3>Math</h3>
+                <p>მათემატიკური ანალიზი და ალბათობის თეორია.</p>
+            </div>
+            <div class="card physics-card">
+                <h3>Physics</h3>
+                <p>მექანიკა, ელექტროდინამიკა და კვანტური ფიზიკა.</p>
+            </div>
+            <div class="card programming-card">
+                <h3>Programming</h3>
+                <p>C++, Python და ვებ-დეველოპმენტის საფუძვლები.</p>
+            </div>
+        </section>
+    </main>
+ 
+</body>
+</html>
